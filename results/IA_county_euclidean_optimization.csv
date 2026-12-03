@@ -1,7 +1,7 @@
 time_best,objective_type,objective,obj_bound,obj_gap,nonzeros,num_solutions,status,contiguity,sparsity,num_callbacks,num_lazy_cuts,bnb_nodes,roots,deviation,contiguity_distance,k,distance_metric
-1.9119999408721924,euclidean_moi,,inf,,1972,0,Infeasible,tree,99.00204449302646,0,0,5542.0,"[56, 26, 40, 27]",50,euclidean,4,euclidean
-1.443000078201294,cut_edges,,inf,,9520,0,Infeasible,tree,99.8537474002525,0,0,3926.0,"[56, 26, 40, 27]",50,euclidean,4,euclidean
-1.4760000705718994,euclidean_moi,,inf,,1972,0,Infeasible,dist,99.00204449302646,0,0,5542.0,"[56, 26, 40, 27]",50,euclidean,4,euclidean
-1.4190001487731934,cut_edges,,inf,,9520,0,Infeasible,dist,99.8537474002525,0,0,3926.0,"[56, 26, 40, 27]",50,euclidean,4,euclidean
-39.76800012588501,euclidean_moi,7972386.64048468,7972386.64048468,0.0,2468,1,Optimal,dag,98.75103742839214,0,0,255396.0,"[56, 26, 40, 27]",50,euclidean,4,euclidean
-3600.715000152588,cut_edges,51.0,40.0,0.21568627450980393,10016,1,Time Limit,dag,99.84612751690432,0,0,1943598.0,"[56, 26, 40, 27]",50,euclidean,4,euclidean
+1.4690001010894775,euclidean_moi,,inf,,1972,0,Infeasible,tree,99.00204449302646,0,0,4595.0,"[56, 26, 40, 27]",50,euclidean,4,euclidean
+4.446999788284302,cut_edges,,inf,,9520,0,Infeasible,tree,99.8537474002525,0,0,7544.0,"[56, 26, 40, 27]",50,euclidean,4,euclidean
+1.121000051498413,euclidean_moi,,inf,,1972,0,Infeasible,dist,99.00204449302646,0,0,4595.0,"[56, 26, 40, 27]",50,euclidean,4,euclidean
+3.8580000400543213,cut_edges,,inf,,9520,0,Infeasible,dist,99.8537474002525,0,0,7544.0,"[56, 26, 40, 27]",50,euclidean,4,euclidean
+66.76399993896484,euclidean_moi,7972386.64048468,7972386.6404846795,1.1681854087283188e-16,2468,1,Optimal,dag,98.75103742839214,0,0,225418.0,"[56, 26, 40, 27]",50,euclidean,4,euclidean
+3600.2699999809265,cut_edges,52.0,40.0,0.23076923076923078,10016,1,Time Limit,dag,99.84612751690432,0,0,2029658.0,"[56, 26, 40, 27]",50,euclidean,4,euclidean
